@@ -1,0 +1,142 @@
+{
+  "repos": {
+    "Alpha-Z-Pte-Ltd/ACRE": {
+      "latest_issue_title": "",
+      "latest_issue_url": "",
+      "max_issue": 0,
+      "pushed_at": "2026-12-18T02:54:51Z",
+      "release_tag": "v1.0"
+    },
+    "Alpha-Z-Pte-Ltd/frontieror-challenge-starter": {
+      "latest_issue_title": "",
+      "latest_issue_url": "",
+      "max_issue": 0,
+      "pushed_at": "2026-11-16T06:58:32Z",
+      "release_tag": null
+    },
+    "Znbne/telco-retrieve": {
+      "latest_issue_title": "",
+      "latest_issue_url": "",
+      "max_issue": 0,
+      "pushed_at": "2026-11-22T20:02:36Z",
+      "release_tag": null
+    },
+    "flux-rs/flux": {
+      "latest_issue_title": "Uninterpreted bitvec functions compare equal for different types",
+      "latest_issue_url": "https://github.com/flux-rs/flux/issues/1946",
+      "max_issue": 1946,
+      "pushed_at": "2026-12-30T03:15:00Z",
+      "release_tag": null
+    },
+    "mixedinteger/MIPcc27": {
+      "latest_issue_title": "",
+      "latest_issue_url": "",
+      "max_issue": 0,
+      "pushed_at": "2026-12-17T11:23:54Z",
+      "release_tag": null
+    },
+    "model-checking/kani": {
+      "latest_issue_title": "Exploring CBMC array comprehensions for unbounded slices and strings (&[bool], &[char], &[NonZero*],",
+      "latest_issue_url": "https://github.com/model-checking/kani/issues/5472",
+      "max_issue": 5472,
+      "pushed_at": "2026-12-28T16:42:12Z",
+      "release_tag": "kani-0.69.0"
+    },
+    "model-checking/verify-rust-std": {
+      "latest_issue_title": "'NonNull::{as_uninit_ref, as_uninit_mut}' preconditions are overly restrictive for uninitialized or",
+      "latest_issue_url": "https://github.com/model-checking/verify-rust-std/issues/899",
+      "max_issue": 899,
+      "pushed_at": "2026-12-24T02:24:09Z",
+      "release_tag": null
+    },
+    "prototypefund/ptf-site": {
+      "latest_issue_title": "",
+      "latest_issue_url": "",
+      "max_issue": 0,
+      "pushed_at": "2026-12-29T11:30:53Z",
+      "release_tag": null
+    },
+    "verifast/verifast": {
+      "latest_issue_title": "[Java] Support enhanced for loops ('for (T x : xs)')",
+      "latest_issue_url": "https://github.com/verifast/verifast/issues/1143",
+      "max_issue": 1143,
+      "pushed_at": "2026-10-09T18:46:08Z",
+      "release_tag": "26.10"
+    }
+  },
+  "vrstd_new_challenges": [],
+  "vrstd_proposals": {
+    "757": {
+      "merged_at": null,
+      "state": "open",
+      "title": "Challenge proposal: safety of str slicing",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/757"
+    },
+    "768": {
+      "merged_at": null,
+      "state": "open",
+      "title": "New challenge: Safety of the SipHash implementation behind DefaultHasher",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/768"
+    },
+    "770": {
+      "merged_at": null,
+      "state": "open",
+      "title": "Challenge proposal: safety of core::io::BorrowedBuf and BorrowedCursor",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/770"
+    },
+    "772": {
+      "merged_at": null,
+      "state": "open",
+      "title": "Challenge proposal: Safety of CString, the owned C string",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/772"
+    },
+    "774": {
+      "merged_at": null,
+      "state": "open",
+      "title": "Challenge proposal: safety of 'core::slice::rotate'",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/774"
+    }
+  },
+  "vrstd_prs": {
+    "864": {
+      "comments": 0,
+      "labels": [],
+      "mergeable": true,
+      "review_comments": 0,
+      "state": "open",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/864"
+    },
+    "868": {
+      "comments": 0,
+      "labels": [],
+      "mergeable": true,
+      "review_comments": 0,
+      "state": "open",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/868"
+    },
+    "869": {
+      "comments": 0,
+      "labels": [],
+      "mergeable": true,
+      "review_comments": 0,
+      "state": "open",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/869"
+    },
+    "870": {
+      "comments": 0,
+      "labels": [],
+      "mergeable": true,
+      "review_comments": 0,
+      "state": "open",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/870"
+    },
+    "907": {
+      "comments": 0,
+      "labels": [],
+      "mergeable": true,
+      "review_comments": 0,
+      "state": "open",
+      "url": "https://github.com/model-checking/verify-rust-std/pull/907"
+    }
+  }
+}
