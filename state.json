@@ -39,7 +39,7 @@
       "latest_issue_title": "High memory use during codegen for static arrays filled with a single byte",
       "latest_issue_url": "https://github.com/model-checking/kani/issues/5475",
       "max_issue": 5475,
-      "pushed_at": "2026-12-28T16:42:12Z",
+      "pushed_at": "2027-01-01T14:06:46Z",
       "release_tag": "kani-0.69.0"
     },
     "model-checking/verify-rust-std": {
